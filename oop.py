@@ -70,8 +70,8 @@ class Bicycle(Vehicle):
 
 car = Car()
 bike = Bicycle()
-# print(car.move()) # Вывод: Car is driving*
-# print(bike.move()) # Вывод: Bicycle is pedaling*
+print(car.move()) # Вывод: Car is driving*
+print(bike.move()) # Вывод: Bicycle is pedaling*
 
 
 """4. Абстракция"""
